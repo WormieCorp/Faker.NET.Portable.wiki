@@ -17,6 +17,8 @@ The other way is downloading and adding a reference to the Faker.Net.Portable.dl
 * [[Address]]
 * [[App]]
 * [[Avatar]]
+  * [[Avatar/RoboHash]]
+  * [[Avatar/FlatHash]]
 * [[Business]]
 * [[Company]]
 * [[Internet]]
