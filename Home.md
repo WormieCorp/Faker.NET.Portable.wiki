@@ -11,7 +11,7 @@ or using the Package Manager Console in Visual Studio
 ```powershell
 Install-Package Faker.Net.Portable
 ```
-The other way is downloading and adding a reference to the Faker.Net.Portable.dll library
+The other way is downloading and adding a reference to the `Faker.Net.Portable.dll` library
 
 ## Examples
 * [[Address]]
