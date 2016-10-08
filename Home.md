@@ -26,4 +26,3 @@ The other way is downloading and adding a reference to the `Faker.Net.Portable.d
 * [[Lorem Ipsum]]
 * [[Names]]
 * [[Phone]]
-* [[Code]]
