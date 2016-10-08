@@ -20,6 +20,7 @@ The other way is downloading and adding a reference to the `Faker.Net.Portable.d
   * [[Avatar/RoboHash]]
   * [[Avatar/FlatHash]]
 * [[Business]]
+* [[Code]]
 * [[Company]]
 * [[Internet]]
 * [[Lorem Ipsum]]
