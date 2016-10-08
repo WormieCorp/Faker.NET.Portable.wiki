@@ -9,4 +9,7 @@ Faker.Avatar.Image(
         string set = "set1")
   => "http://robohash.org/dictasitsit.png?size=300x300&set=set1"
 ```
+
+## Previews
+### Image ###
 ![](http://robohash.org/dictasitsit.png?size=300x300&set=set1)
