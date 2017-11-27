@@ -19,6 +19,7 @@ The other way is downloading and adding a reference to the `Faker.Net.Portable.d
 * [[Avatar]]
   * [[Avatar/RoboHash]]
   * [[Avatar/FlatHash]]
+* [[Boolean]]
 * [[Business]]
 * [[Code]]
 * [[Company]]
